@@ -118,4 +118,4 @@ o que ainda dá pra fazer, em que ordem, o que já era, e como reduzir dano.
   índice, fonte e data. Trabalhista e previdenciário exigem conferência com o
   cálculo oficial (PJe-Calc / INSS) antes de virar pedido.
 - Ao terminar, informe as linhas que devem entrar como checkpoint no
-  `briefing.md` — quem atualiza o briefing é a skill `escritorio`, não você.
+  `briefing.md` — quem atualiza o briefing é a skill `caso-novo`, não você.

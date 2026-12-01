@@ -41,7 +41,7 @@ movimento anotado antes de acontecer, para poder voltar.
    Só é duplicado se o conteúdo é igual, não o nome.
 6. **Subpasta de máquina não tem número** (`arquivo/`, `_a-classificar/`). O que tem número,
    abre-se; o que não tem, é bastidor.
-7. Pasta de caso de cliente segue a estrutura da skill `escritorio` (`reuniao/`,
+7. Pasta de caso de cliente segue a estrutura da skill `caso-novo` (`reuniao/`,
    `documentos/`, `pesquisa/`...). Não invente outra.
 
 ## O plano, antes de qualquer movimento
@@ -98,7 +98,7 @@ já mexeu no destino, ou já existe algo na origem) é listado e nada é sobresc
 1. Pasta de cliente: acrescente um checkpoint no `briefing.md` do caso ("### DD/MM/AAAA —
    Pasta organizada", com o registro). Se os documentos mudaram de nome, atualize a seção 8
    do briefing com os nomes novos. Caso sem `briefing.md`: crie a partir do modelo da skill
-   `escritorio` (`.claude/skills/escritorio/referencias/modelo-briefing.md`), não um
+   `caso-novo` (`.claude/skills/caso-novo/referencias/modelo-briefing.md`), não um
    arquivo avulso.
 2. **Depois disso**, a última mensagem ao advogado é a entrega, sempre completa, mesmo que
    você tenha acabado de mexer no briefing:

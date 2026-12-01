@@ -107,4 +107,4 @@ levadas, carregador, internet de reserva)
   está na pasta vai `[CONFERIR]`.
 - Para a faixa de acordo detalhada, indique o agente `acordo`.
 - Ao terminar, informe as linhas que devem entrar como checkpoint no
-  `briefing.md` — quem atualiza o briefing é a skill `escritorio`, não você.
+  `briefing.md` — quem atualiza o briefing é a skill `caso-novo`, não você.

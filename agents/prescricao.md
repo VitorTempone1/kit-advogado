@@ -105,4 +105,4 @@ fonte recuperada ou `[não verificado]`)
 - Não confunda prazo de prescrição com prazo processual: este agente cuida do
   primeiro; o segundo é do Conector DJEN.
 - Ao terminar, informe as linhas que devem entrar como checkpoint no
-  `briefing.md` — quem atualiza o briefing é a skill `escritorio`, não você.
+  `briefing.md` — quem atualiza o briefing é a skill `caso-novo`, não você.

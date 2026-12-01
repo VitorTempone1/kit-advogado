@@ -13,7 +13,7 @@ Não cria um arquivo paralelo.
 
 1. **Leia o perfil** (`AGENTS.md` da raiz): nome do escritório e do advogado. Sem perfil,
    peça `/setup` e pare.
-2. **Ache ou crie a pasta do caso**, do jeito da skill `escritorio`: organização em
+2. **Ache ou crie a pasta do caso**, do jeito da skill `caso-novo`: organização em
    `clientes/AGENTS.md`; sem ela, `clientes/<slug>/` (nome em minúsculas, sem acento, com
    hífen). Pasta com esse nome já existe: pergunte se é o mesmo cliente.
 3. **Pegue a reunião.** Nesta ordem:
@@ -31,7 +31,7 @@ Não cria um arquivo paralelo.
 
 ## O que vai para o briefing
 
-O modelo é `.claude/skills/escritorio/referencias/modelo-briefing.md`.
+O modelo é `.claude/skills/caso-novo/referencias/modelo-briefing.md`.
 
 - **Briefing não existe:** copie o modelo, troque `{{ESCRITORIO}}`, `{{ADVOGADO}}`,
   `{{CLIENTE}}`, `{{SLUG}}`, `{{PASTA}}` e `{{DATA}}`, e preencha.
@@ -63,7 +63,7 @@ Regras da ficha:
   DJEN. Sem o Conector ou sem o regime definido, escreva `⚠️ calcular` e avise.
   Risco de prescrição ou de prazo perto é a **primeira** linha da entrega.
 - Teses (seção 5) ficam vazias nesta etapa, a não ser que o advogado tenha dito na reunião.
-  Quem pesquisa tese são os agentes da skill `escritorio`.
+  Quem pesquisa tese são os agentes da skill `caso-novo`.
 
 ## Documentos que faltam
 
@@ -88,7 +88,7 @@ Em texto, nesta ordem:
 4. O que só tem a palavra do cliente.
 5. A lista de documentos para pedir ao cliente, em linguagem de leigo, pronta para colar.
 6. As perguntas que ficaram sem resposta na reunião.
-7. Próximo passo sugerido (ex.: "rodar os agentes da skill escritorio", "gerar o kit de
+7. Próximo passo sugerido (ex.: "rodar os agentes da skill caso-novo", "gerar o kit de
    contratação").
 
 Nada disso sai da máquina. Você não fala com o cliente; o advogado decide o que mandar.

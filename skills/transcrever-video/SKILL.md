@@ -58,7 +58,7 @@ Casos novos seguem a organização descrita em `clientes/AGENTS.md`; sem essa de
 
 Depois de gravar a transcrição, **escreva também o `.resumo.md` ao lado**, com:
 objetivo da conversa, principais conclusões, tópicos, próximos passos e itens de
-ação. É o resumo que a skill `escritorio` vai ler nas próximas vezes; a
+ação. É o resumo que a skill `caso-novo` vai ler nas próximas vezes; a
 transcrição completa só é aberta para tirar dúvida pontual, buscando o trecho.
 Essa disciplina é o que faz o kit caber no plano Claude Pro.
 

@@ -1,6 +1,6 @@
 ---
-name: escritorio
-description: Assistente do escritório de advocacia. Abre a pasta do cliente, escreve e MANTÉM o briefing.md com checkpoints datados, e dispara os três agentes jurídicos (pesquisa-juridica, parte-contraria, head-juridico). Use quando o advogado disser "/escritorio", "atendi um cliente hoje", "novo caso", "abre a pasta do fulano", "o cliente me mandou documentos", "atualiza o briefing", "roda os agentes", "me prepara pra audiência", ou quando qualquer tratativa jurídica de cliente real começar ou avançar.
+name: caso-novo
+description: Assistente do escritório de advocacia. Abre a pasta do cliente, escreve e MANTÉM o briefing.md com checkpoints datados, e dispara os três agentes jurídicos (pesquisa-juridica, parte-contraria, head-juridico). Use quando o advogado disser "/caso-novo", "atendi um cliente hoje", "novo caso", "abre a pasta do fulano", "o cliente me mandou documentos", "atualiza o briefing", "roda os agentes", "me prepara pra audiência", ou quando qualquer tratativa jurídica de cliente real começar ou avançar.
 ---
 
 # Assistente de escritório
@@ -37,7 +37,7 @@ jogo. **Controle é tudo.**
    └── estrategia/
    ```
    O modelo do briefing está em
-   `.claude/skills/escritorio/referencias/modelo-briefing.md`, aqui no repositório.
+   `.claude/skills/caso-novo/referencias/modelo-briefing.md`, aqui no repositório.
    Substitua `{{ESCRITORIO}}`, `{{ADVOGADO}}`, `{{CLIENTE}}`, `{{SLUG}}`, `{{PASTA}}`
    (o caminho da pasta do caso) e `{{DATA}}` ao copiar — escritório e advogado saem do perfil.
 

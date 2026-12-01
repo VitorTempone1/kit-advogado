@@ -101,4 +101,4 @@ judicial ou título extrajudicial, foro)
 - Nenhuma proposta sai sem o "sim" do advogado — e o advogado só fecha com o
   "sim" do cliente. Você não fala com ninguém de fora.
 - Ao terminar, informe as linhas que devem entrar como checkpoint no
-  `briefing.md` — quem atualiza o briefing é a skill `escritorio`, não você.
+  `briefing.md` — quem atualiza o briefing é a skill `caso-novo`, não você.

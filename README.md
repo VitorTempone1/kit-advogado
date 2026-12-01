@@ -90,7 +90,7 @@ Você não precisa decorar o nome: fale como falaria com um assistente ("faz a f
 
 | Skill | O que faz |
 |---|---|
-| `escritorio` | Abre a pasta do cliente, mantém o `briefing.md` do caso e coloca os três advogados de IA para trabalhar |
+| `caso-novo` | Abre a pasta do cliente, mantém o `briefing.md` do caso e coloca os três advogados de IA para trabalhar |
 | `ficha-de-atendimento` | A reunião com o cliente vira a ficha do caso no briefing, com a lista de documentos para pedir |
 | `kit-contratacao` | Procuração, contrato de honorários e declaração de hipossuficiência em Word, com o que falta marcado `[PREENCHER]` |
 | `avisar-cliente` | Decisão, sentença ou intimação vira mensagem curta e leiga para o cliente, pronta para o WhatsApp |
